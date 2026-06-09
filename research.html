@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research - Madina Ganieva</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" 
+       rel="stylesheet">
+    <link href="./src/style.css" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0A0D04;
+            --text: #FAFFF3;
+            --accent: #C0F53D;
+            --content-width: 1554px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Roboto', sans-serif;
+            overflow-x: hidden;
+        }
+
+
+
+        .page {
+            min-height: 100vh;
+            background: var(--bg);
+        }
+
+        .container-custom {
+            width: min(100%, 1920px);
+            margin: 0 auto;
+            padding-left: clamp(20px, 5vw, 160px);
+            padding-right: clamp(20px, 5vw, 160px);
+            padding-top: clamp(28px, 4.6vw, 88px);
+            padding-bottom: clamp(32px, 5vw, 80px);
+        }
+
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: clamp(48px, 6vw, 96px);
+        }
+
+        .brand {
+            font-family: 'Roboto', serif;
+            font-weight: 500;
+            font-size: clamp(40px, 4vw, 64px);
+            line-height: 1.1;
+            color: var(--accent);
+            text-decoration: none;
+            position: relative;
+            z-index: 20;
+        }
+
+        .nav-desktop {
+            display: flex;
+            align-items: center;
+            gap: clamp(20px, 2vw, 46px);
+        }
+
+        .nav-desktop a {
+            text-decoration: none;
+            color: var(--text);
+            font-size: clamp(18px, 2vw, 40px);
+            font-weight: 400;
+            line-height: 1.2;
+            transition: .2s ease;
+        }
+
+        .nav-desktop a:hover {
+    color: var(--accent);
+        }
+
+
+
+        .project-wrap {
+            max-width: var(--content-width);
+            margin: 0 auto 140px auto;
+        }
+
+        .project-title {
+            margin: 0 0 18px 0;
+            font-family: 'Roboto', serif;
+            font-weight: 500;
+            font-size: 48px;
+            line-height: 1.154;
+            color: var(--accent);
+        }
+
+        .project-text {
+            max-width: 1554px;
+            margin: 0 0 80px 0;
+            font-size: 24px;
+            line-height: 1.24;
+            letter-spacing: 0.05em;
+            color: var(--text);
+        }
+        
+        .project-text a{
+            color: var(--accent);
+            text-decoration: underline;
+            text-underline-offset: 4px;
+            transition: .2s ease;
+        }
+
+        .project-text a:hover{
+            opacity: 0.7;
+        }
+
+        .gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 104px;
+        }
+
+        .gallery-item {
+            width: 100%;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            background: #e7e7e7;
+        }
+
+
+        @media (max-width: 991.98px) {
+
+            .project-title {
+                font-size: 42px;
+            }
+
+            .project-text {
+                font-size: 18px;
+                margin-bottom: 48px;
+            }
+
+            .gallery {
+                gap: 36px;
+            }
+        }
+
+        @media (max-width: 428px) {
+            .container-custom {
+                width: 100%;
+                padding-left: 48px;
+                padding-right: 51px;
+                padding-top: 35px;
+                padding-bottom: 32px;
+            }
+
+            .topbar {
+                margin-bottom: 54px;
+            }
+
+            .brand {
+                font-size: 40px;
+                line-height: 44px;
+            }
+
+            .project-wrap {
+                max-width: 328px;
+                margin: 0;
+            }
+
+            .project-title {
+                font-size: 24px;
+                line-height: 1.16;
+                margin: 0 0 10px 0;
+            }
+
+            .project-text {
+                max-width: 328px;
+                font-size: 12px;
+                line-height: 1.16;
+                letter-spacing: 0.05em;
+                margin: 0 0 26px 0;
+            }
+
+            .gallery {
+                gap: 16px;
+            }
+
+            .gallery-item img {
+                width: 328px;
+                max-width: 100%;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="page">
+        <div class="container-custom">
+            <header class="topbar">
+                <a href="index.html" class="brand">MG</a>
+
+                <nav class="nav-desktop">
+                    <a href="archive.html">ARCHIVE</a>
+                </nav>
+
+                <button class="burger" aria-label="Open menu">
+                    <span></span>
+                    <span></span>
+                </button>
+            </header>
+
+            <section class="project-wrap">
+                <h1 class="project-title">Anaiis</h1>
+
+                <div class="project-text">
+                     <p>
+                         <a href="https://anaiis.world" target="_blank">anaiis.world</a> acts as a form of experimental personal portfolio, displaying the artist’s work in a highly visual and non-linear
+                        fashion. Instead of adhering to a conventional layout, the site uses layered images, emotive typography, and
+                        unconventional navigation to reflect the artist’s personality and style.
+                        </p>
+
+                    <p>
+                        What makes it stand out is the emphasis it places on the artist’s expression rather than the practicality of the site.
+                        It feels more akin to exploring a digital art piece than a conventional portfolio, highlighting the potential for
+                        self-expression through web design rather than information display.
+                    </p>
+                </div>
+
+                <section class="gallery">
+                    <div class="gallery-item">
+                        <img src="./src/research/research1.png" alt="research project image 1">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="./src/research/research2.png" alt="research project image 2">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="./src/research/research3.png" alt="research project image 3">
+                    </div>
+                </section>
+            </section>
+
+            <section class="project-wrap">
+                <h1 class="project-title">BRUNO SIMON</h1>
+
+                <div class="project-text">
+                    <p>
+                        <a href="https://bruno-simon.com" target="_blank">bruno-simon.com</a> is a web-app in disguise as a portfolio, where
+                        the user experience involves navigating through a 3D world by driving a car.
+                    </p>
+                    
+                    <p>
+                        It’s worth mentioning that it’s a unique design since it completely rethinks the possibilities of a portfolio’s
+                        functionality, transforming it into a gaming experience. The site was built with 3D technologies like WebGL, showing
+                        the developer’s high technical skills in a fun and entertaining way.
+                    </p>
+                    
+                    <p>
+                        What’s more important, though, is that the design shows that websites don’t have to be built according to the rules
+                        of user experience, making it a much more powerful tool than a regular portfolio.
+                    </p>
+                </div>
+
+                <section class="gallery">
+                    <div class="gallery-item">
+                        <img src="./src/research/research4.png" alt="research project image 4">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="./src/research/research5.png" alt="research project image 5">
+                    </div>
+                </section>
+            </section>
+
+            <section class="project-wrap">
+                <h1 class="project-title">Jules Esick Photographer</h1>
+
+                <div class="project-text">
+                    <p>
+                        <a href="https://julesesick.com" target="_blank">julesesick.com</a> appears to be a creative portfolio web page with
+                        enhanced interactivity, where design simplicity is paired with subtle animations and transitions. While not as
+                        experimental in design, the site strikes a good balance between creativity and usability.
+                    </p>
+                    
+                    <p>
+                        The notable aspect of this site is its attention to detail in terms of motion and typography, where small
+                        interactions enhance the overall experience. This site shows a more realistic approach to creative web design, where
+                        usability and design are not at odds with each other.
+                    </p>
+                </div>
+
+                <section class="gallery">
+                    <div class="gallery-item">
+                        <img src="./src/research/research6.png" alt="research project image 7">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="./src/research/research7.png" alt="research project image 8">
+                    </div>
+                </section>
+            </section>
+
+            <section class="project-wrap">
+                <h1 class="project-title">BP&O</h1>
+
+                <div class="project-text">
+                    <p>
+                        <a href="https://bpando.org" target="_blank">bpando.org</a> functions as a curated archive of design projects,
+                        particularly in branding and visual identity. It presents high-quality case studies with images and written
+                        analysis, making it both inspirational and educational.
+                    </p>
+                    
+                    <p>
+                        What makes it noteworthy is its editorial approach — it doesn’t just store work, it explains and critiques it, which
+                        adds depth compared to a simple gallery.
+                    </p>
+                </div>
+
+                <section class="gallery">
+                    <div class="gallery-item">
+                        <img src="./src/research/research8.png" alt="research project image 7">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="./src/research/research9.png" alt="research project image 8">
+                    </div>
+                </section>
+            </section>
+          
+             <section class="project-wrap">
+                <h1 class="project-title">Hoverstat</h1>
+
+                <div class="project-text">
+                    <p>
+                        <a href="https://hoverstat.es" target="_blank">hoverstat.es</a> is a curated archive of experimental web design,
+                        focusing on innovative and unconventional websites. It
+                        highlights projects that push boundaries in interaction and aesthetics rather than standard usability.
+                    </p>
+                    
+                    <p>
+                        It’s noteworthy because it acts as a filter for quality and experimentation, showcasing cutting-edge digital design
+                        trends rather than overwhelming users with everything.
+                    </p>
+                </div>
+
+                <section class="gallery">
+                    <div class="gallery-item">
+                        <img src="./src/research/research10.png" alt="research project image 7">
+                    </div>
+                </section>
+            </section>
+
+            <section class="project-wrap">
+                <h1 class="project-title">The Pudding</h1>
+
+                <div class="project-text">
+                    <p>
+                        <a href="https://pudding.cool" target="_blank">pudding.cool</a> is a collection of interactive visual essays that
+                        explore cultural and social topics through data and storytelling. It combines design, journalism, and interactivity
+                        to present complex ideas in an engaging way.
+                    </p>
+                    
+                    <p>
+                        What makes it stand out is its use of interactivity and data visualisation, turning the archive into an active
+                        learning experience rather than passive browsing.
+                    </p>
+                </div>
+
+                <section class="gallery">
+                    <div class="gallery-item">
+                        <img src="./src/research/research11.png" alt="research project image 7">
+                    </div>
+                </section>
+            </section>
+
+        </div>
+    </main>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <div class="mobile-menu-top">
+                <a href="index.html" class="mobile-brand">MG</a>
+                
+            </div>
+
+            <nav class="mobile-nav">
+                <a href="archive.html">ARCHIVE</a>
+            </nav>
+        </div>
+    </div>
+
+    <script src="./src/script.js"></script>
+</body>
+
+</html>
